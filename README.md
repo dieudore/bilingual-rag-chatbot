@@ -1,4 +1,3 @@
-# bilingual-rag-chatbot
 # Bilingual Context-Aware AI Chatbot (RAG + MySQL)
 
 An interactive, bilingual (English & French) conversational AI assistant capable of answering domain-specific questions accurately using custom uploaded documents (PDFs and text files), while persisting session histories and interaction metrics in MySQL.
