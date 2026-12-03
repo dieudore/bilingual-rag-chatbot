@@ -41,3 +41,25 @@ This project combines Retrieval-Augmented Generation (RAG) with relational datab
    ```bash
    git clone [https://github.com/dieudore/bilingual-rag-chatbot.git](https://github.com/dieudore/bilingual-rag-chatbot.git)
    cd bilingual-rag-chatbot
+2. **Create and activate a virtual environment:**
+   ```bash
+   python -m venv venv
+   source venv/bin/activate  # On Windows: venv\Scripts\activate
+3. **Install dependencies:**
+   ```bash
+   pip install -r requirements.txt
+4. **Configure environment variables:**
+   ```bash
+   OPENAI_API_KEY=your_openai_api_key
+   MYSQL_HOST=localhost
+   MYSQL_USER=your_mysql_user
+   MYSQL_PASSWORD=your_mysql_password
+   MYSQL_DATABASE=rag_chatbot_db
+5. **Configure environment variables:**
+   ```bash**
+   streamlit run app.py
+
+Author
+AKOA Dominique Dieudonné
+
+Junior AI Engineer & Telecommunications Engineer (B.Sc.)
