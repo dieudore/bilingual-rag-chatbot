@@ -27,6 +27,17 @@ This project combines Retrieval-Augmented Generation (RAG) with relational datab
 2. **Retrieval & Generation:** User queries trigger similarity searches in ChromaDB to retrieve relevant context chunks, which are passed alongside conversation history to the **OpenAI LLM** via **LangChain**.
 3. **Database Logging:** Each interaction, session ID, timestamp, and feedback score is written to **MySQL** for session persistence and downstream analytics.
 
+## Project Structure
+
+```text
+bilingual-rag-chatbot/
+├── app.py              # Streamlit frontend UI and user session orchestration
+├── rag_engine.py       # Document chunking, ChromaDB vector indexing, and LangChain RAG pipeline
+├── db_manager.py       # MySQL connection handling, schema management, and interaction logging
+├── schema.sql          # MySQL database schema definition
+├── requirements.txt    # Python dependencies
+└── README.md           # Project documentation
+
 ## Getting Started
 
 ### Prerequisites
