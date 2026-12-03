@@ -1,1 +1,44 @@
 # bilingual-rag-chatbot
+# Bilingual Context-Aware AI Chatbot (RAG + MySQL)
+
+An interactive, bilingual (English & French) conversational AI assistant capable of answering domain-specific questions accurately using custom uploaded documents (PDFs and text files), while persisting session histories and interaction metrics in MySQL.
+
+## Overview
+
+This project combines Retrieval-Augmented Generation (RAG) with relational database logging to provide grounded, context-aware answers across multi-page documents in both French and English. Built with a clean Streamlit interface, it reduces information retrieval time while capturing structured analytics on chatbot usage and user feedback.
+
+## Key Features
+
+- **Bilingual Support (EN/FR):** Understands and responds naturally in both English and French based on user queries and uploaded documents.
+- **Custom Document Ingestion:** Supports uploading and indexing custom PDF and plain-text files using recursive character text splitting and vector embeddings.
+- **Persistent Session & Analytics Logging:** Stores conversation histories, user metadata, and feedback metrics in a MySQL relational database for structured SQL querying and performance tracking.
+- **Interactive Web Interface:** Clean, user-friendly chat UI built with Streamlit for seamless document uploads and real-time Q&A.
+
+## Tech Stack
+
+- **Language:** Python
+- **LLM & Orchestration:** LangChain, OpenAI API
+- **Vector Database:** ChromaDB
+- **Relational Database:** MySQL
+- **Frontend UI:** Streamlit
+
+## Architecture
+
+1. **Document Ingestion Pipeline:** Uploaded documents (`.pdf`, `.txt`) are parsed, split into semantic chunks via recursive character text splitting, embedded, and stored in **ChromaDB**.
+2. **Retrieval & Generation:** User queries trigger similarity searches in ChromaDB to retrieve relevant context chunks, which are passed alongside conversation history to the **OpenAI LLM** via **LangChain**.
+3. **Database Logging:** Each interaction, session ID, timestamp, and feedback score is written to **MySQL** for session persistence and downstream analytics.
+
+## Getting Started
+
+### Prerequisites
+
+- Python 3.9+
+- MySQL Server
+- OpenAI API Key
+
+### Installation
+
+1. **Clone the repository:**
+   ```bash
+   git clone [https://github.com/dieudore/bilingual-rag-chatbot.git](https://github.com/dieudore/bilingual-rag-chatbot.git)
+   cd bilingual-rag-chatbot
