@@ -66,7 +66,7 @@ bilingual-rag-chatbot/
    MYSQL_USER=your_mysql_user
    MYSQL_PASSWORD=your_mysql_password
    MYSQL_DATABASE=rag_chatbot_db
-5. **Configure environment variables:**
+5. **Run the application:**
    ```bash
    streamlit run app.py
 
