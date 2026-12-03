@@ -56,7 +56,7 @@ This project combines Retrieval-Augmented Generation (RAG) with relational datab
    MYSQL_PASSWORD=your_mysql_password
    MYSQL_DATABASE=rag_chatbot_db
 5. **Configure environment variables:**
-   ```bash**
+   ```bash
    streamlit run app.py
 
 Author
